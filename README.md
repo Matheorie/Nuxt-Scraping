@@ -1,5 +1,12 @@
 # internship-review-vue
 
+## Évaluation
+
+- **Membres du groupe :** Gauthier Le Brun, Mathéo Judenne
+- **Sujet choisi :** Sujet A - Historique de recherche
+
+---
+
 Monorepo « recherche de stages » : Vue 3 (Vite) + Nuxt 4. Même API partagée (json-server).
 
 ## Structure
